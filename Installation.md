@@ -23,6 +23,7 @@ Git est un gestionnaire de version et est disponible [à cette adresse](http://g
 - Téléchargez la dernière version stable d'OpenParty
   - Soit directement [en zip](https://github.com/Lesterpig/openparty/archive/master.zip)
   - Soit via git dans un terminal : `git clone https://github.com/Lesterpig/openparty.git`
+- Ouvrez un terminal dans ce dossier et installer les dépendances avec la commande `npm install`
 - Allez dans le dossier `config` et copiez le fichier `config_sample.js` dans `config.js` dans le même dossier
 
 ## Installation de Mafia
