@@ -1,4 +1,4 @@
-Ce projet a besoin de **node.js** et **npm** pour s'exécuter en serveur. Les clients auront juste besoin d'un **navigateur internet** pour accéder au jeu.
+Ce projet a besoin de **node.js** et **npm** pour s'exécuter en serveur. Les clients auront seulement besoin d'un **navigateur internet** pour accéder au jeu.
 
 
 ***
@@ -20,27 +20,45 @@ Git est un gestionnaire de version et est disponible [à cette adresse](http://g
 
 ## Installation de OpenParty
 
-- Téléchargez la dernière version stable d'OpenParty
+Avant d'installer l'extension Mafia, vous devez au préalable avoir installé le moteur Openparty. Pour commencer : 
+
+1| Téléchargez la dernière version stable d'OpenParty
   - Soit directement [en zip](https://github.com/Lesterpig/openparty/archive/master.zip)
   - Soit via git dans un terminal : `git clone https://github.com/Lesterpig/openparty.git`
-- Ouvrez un terminal dans ce dossier et installer les dépendances avec la commande `npm install`
-- Allez dans le dossier `config` et copiez le fichier `config_sample.js` dans `config.js` dans le même dossier
+
+2| Ouvrez un terminal (ou invité de commande) dans le dossier contenant les fichiers du serveur et installer les dépendances avec la commande `npm install`
+
+3| Allez dans le dossier `config` et faites une copie du fichier `config_sample.js` puis renommer la copie en `config.js` dans le même dossier
+
+Openparty est maintenant installé.
 
 ## Installation de Mafia
 
-- Dans le dossier d'OpenParty
-- Créez un dossier `data`
-- Dans ce dossier `data`, placez le code d'OpenParty-Mafia
+Une fois Openparty installé, il vous faut installer l'extension Mafia. Pour cela, vous devez : 
+
+1| Créer un dossier `data` dans le dossier d'Openparty
+
+2| Créer un dossier `mafia` dans le dossier `data`
+
+3| Placer tous les fichiers de l'extension dans le dossier `mafia` : 
   - Soit via [le zip](https://github.com/Lesterpig/openparty-mafia/archive/master.zip)
   - Soit via `git clone https://github.com/Lesterpig/openparty-mafia.git`
 
 ## Lancement du serveur Mafia
 
-- Dans le dossier d'OpenParty, ouvrez un terminal
-- Tapez `npm start`
-- Un message en vert doit vous indiquer que tout s'est bien passé
-- Visitez `http://localhost:3040` pour jouer !
-- Mafia se comporte comme tout autre serveur de jeu. Vous pouvez donc le placer sur votre ordinateur et configurer proprement un NAT (ou Hamachi) pour autoriser d'autres utilisateurs à jouer avec vous.
+Maintenant que tout est opérationnel, il ne reste qu'à démarrer le serveur.
+
+1| Dans le dossier d'OpenParty, ouvrez un terminal (ou invité de commande)
+
+2| Tapez la commande `npm start`
+
+3| Si l'installation a été correctement effectuée, un message en vert doit vous indiquer que tout s'est bien passé
+
+4| Vous pouvez accéder à Openparty en allant à l'adresse `http://localhost:3040` sur votre navigateur
+
+Mafia se comporte comme tout autre serveur de jeu. Vous pouvez donc le placer sur votre ordinateur et configurer proprement un NAT (ou Hamachi) pour autoriser d'autres utilisateurs à jouer avec vous.
+
+_A savoir : pour conserver le serveur ouvert, vous devez laisser l'invité de commande ouvert. Pour fermer le serveur, fermer tout simplement le terminal._
 
 ## Mise à jour (avec Git)
 
