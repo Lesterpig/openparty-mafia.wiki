@@ -26,9 +26,9 @@ Avant d'installer l'extension Mafia, vous devez au préalable avoir installé le
   - Soit directement [en zip](https://github.com/Lesterpig/openparty/archive/master.zip)
   - Soit via git dans un terminal : `git clone https://github.com/Lesterpig/openparty.git`
 
-2| Ouvrez un terminal (ou invité de commande) dans le dossier contenant les fichiers du serveur et installer les dépendances avec la commande `npm install`
+2| Ouvrez un terminal (ou invité de commande) dans le dossier contenant les fichiers du serveur et installez les dépendances avec la commande `npm install`
 
-3| Allez dans le dossier `config` et faites une copie du fichier `config_sample.js` puis renommer la copie en `config.js` dans le même dossier
+3| Allez dans le dossier `config` et faites une copie du fichier `config_sample.js` puis renommez la copie en `config.js` dans le même dossier
 
 Openparty est maintenant installé.
 
